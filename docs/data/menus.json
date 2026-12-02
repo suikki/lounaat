@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:31:26Z",
+  "generated_at": "2026-12-02T22:50:03Z",
   "iso_week": 49,
   "restaurants": [
     {
@@ -301,6 +301,10 @@
                   "meta": "M, G"
                 },
                 {
+                  "name": "– täysjyväriisiä",
+                  "meta": "G, VEG"
+                },
+                {
                   "name": "Punajuurisosekeittoa vuohenjuustolla",
                   "meta": "L, G"
                 },
@@ -565,7 +569,7 @@
                   "meta": "L, G"
                 },
                 {
-                  "name": "Maalaislohkoperunoita",
+                  "name": "Maalaisperunat",
                   "meta": "L, M, G, VEG"
                 },
                 {
@@ -754,20 +758,6 @@
                 {
                   "name": "Sinappisilliä",
                   "meta": "L, M, G"
-                }
-              ],
-              "price": "13,80 €"
-            },
-            {
-              "name": "Pizzalounas",
-              "dishes": [
-                {
-                  "name": "Paholaisen kanapizzaa",
-                  "meta": "VL"
-                },
-                {
-                  "name": "Vihreää salaattia",
-                  "meta": "L, M, G, VEG"
                 }
               ],
               "price": "13,80 €"
