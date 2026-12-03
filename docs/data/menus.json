@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:50:03Z",
+  "generated_at": "2026-12-03T09:11:46Z",
   "iso_week": 49,
   "restaurants": [
     {
@@ -567,6 +567,10 @@
                 {
                   "name": "Itte tehtyjä punajuuri-halloumipihvejä",
                   "meta": "L, G"
+                },
+                {
+                  "name": "Antellin lasagnea",
+                  "meta": "L"
                 },
                 {
                   "name": "Maalaisperunat",
