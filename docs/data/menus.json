@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:04:21Z",
+  "generated_at": "2026-12-04T06:05:11Z",
   "iso_week": 49,
   "restaurants": [
     {
@@ -363,7 +363,7 @@
                   "meta": "M, G"
                 },
                 {
-                  "name": "Miilunpolttajanpasta Amerikan pekonilla ja parmesanilla",
+                  "name": "Miilunpolttajan spagettia Amerikan pekonilla ja parmesanilla",
                   "meta": "L"
                 },
                 {
@@ -660,6 +660,10 @@
                   "meta": "L, M, G, VEG"
                 },
                 {
+                  "name": "Chipotle-ananas-kanatacoja",
+                  "meta": "L, M, G"
+                },
+                {
                   "name": "Valkosipuliperunoita",
                   "meta": "L, M, G, VEG"
                 },
@@ -758,6 +762,14 @@
                 {
                   "name": "Sinappisilliä",
                   "meta": "L, M, G"
+                },
+                {
+                  "name": "Paahdettua porkkanaa",
+                  "meta": "L, M, G"
+                },
+                {
+                  "name": "Punajuuri-vuohenjuustokiusausta",
+                  "meta": "VL, G"
                 }
               ],
               "price": "13,80 €"
