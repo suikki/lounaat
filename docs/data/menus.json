@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:11:46Z",
+  "generated_at": "2026-12-04T02:04:21Z",
   "iso_week": 49,
   "restaurants": [
     {
@@ -133,7 +133,7 @@
                 },
                 {
                   "name": "Täyteläinen butter halloumi pata L, G, KASVIS",
-                  "meta": null
+                  "meta": "SAA nochicken, VEG"
                 }
               ],
               "price": "13,80 €"
@@ -327,23 +327,19 @@
               "dishes": [
                 {
                   "name": "Tapolan mustamakkaraa ja puolukkahilloa",
-                  "meta": "M, G"
+                  "meta": "M, G, VEG"
                 },
                 {
                   "name": "– perunamuusia",
                   "meta": "L, G"
                 },
                 {
-                  "name": "Harissaranskankermalla gratinoitu kana-kasvispannu",
+                  "name": "Harissa-ranskankermalla gratinoitu kana-kasvispannu",
                   "meta": "L, G"
                 },
                 {
                   "name": "Tomaattinen puna-ahvenkeitto",
                   "meta": "M, G"
-                },
-                {
-                  "name": "Kahvin kanssa paljon toivotut letut mansikkahillon ja kermavaahdon kera",
-                  "meta": null
                 }
               ],
               "price": "13,80 €"
@@ -653,7 +649,7 @@
               "dishes": [
                 {
                   "name": "Kanaa kirsikka-mallaskastikkeessa",
-                  "meta": "L, M, G"
+                  "meta": "L, M"
                 },
                 {
                   "name": "Porsaanleikkeitä",
