@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:05:11Z",
+  "generated_at": "2026-12-04T16:05:34Z",
   "iso_week": 49,
   "restaurants": [
     {
@@ -169,7 +169,7 @@
               "name": "Lounas",
               "dishes": [
                 {
-                  "name": "Pitkään haudutettua possun kaslerpaistia",
+                  "name": "Pitkään haudutettua possun kasslerpaistia",
                   "meta": "M, G"
                 },
                 {
@@ -183,7 +183,7 @@
               "name": "Keitto",
               "dishes": [
                 {
-                  "name": "kermaista kukkakaalikeittoa L, G, KASVIS",
+                  "name": "Kermaista kukkakaalikeittoa L, G, KASVIS",
                   "meta": null
                 }
               ],
@@ -195,6 +195,16 @@
                 {
                   "name": "Chefs lasagne",
                   "meta": "L"
+                }
+              ],
+              "price": null
+            },
+            {
+              "name": "Jälkiruoka",
+              "dishes": [
+                {
+                  "name": "suklaavanukasta",
+                  "meta": "SAA M, VEG, L, G"
                 }
               ],
               "price": null
@@ -795,6 +805,18 @@
                 {
                   "name": "Itte tehtyjä porkkanaohukaisia",
                   "meta": "L"
+                },
+                {
+                  "name": "Lihapyöryköitä",
+                  "meta": "L, M"
+                },
+                {
+                  "name": "Itte tehtyjä pinaattiohukaisia",
+                  "meta": "L"
+                },
+                {
+                  "name": "Porsaanleikkeitä",
+                  "meta": "L, M"
                 },
                 {
                   "name": "Grilliperunoita",
