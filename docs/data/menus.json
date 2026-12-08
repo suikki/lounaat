@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:55:52Z",
+  "generated_at": "2026-12-08T14:40:22Z",
   "iso_week": 50,
   "restaurants": [
     {
@@ -1181,7 +1181,7 @@
         }
       ],
       "hours": "10:30–14:30",
-      "error": "RuntimeError: scraper returned 0 dishes and 0 notes"
+      "error": null
     }
   ]
 }
