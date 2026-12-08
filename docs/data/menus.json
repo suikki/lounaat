@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:49:23Z",
+  "generated_at": "2026-12-08T11:55:52Z",
   "iso_week": 50,
   "restaurants": [
     {
@@ -65,7 +65,7 @@
                 },
                 {
                   "name": "Mausteinen kasvis rogan josh curry",
-                  "meta": "M, G, VEG"
+                  "meta": "M, VEG"
                 },
                 {
                   "name": "Chef: Mehevää broilerin rintafilettä, risottoa & salsa verdeä",
@@ -266,7 +266,7 @@
                   "meta": "M, G"
                 },
                 {
-                  "name": "– pannukakkua ja hilloa",
+                  "name": "– pannukakkua ripauksella kardemummaa ja mansikkahilloa",
                   "meta": null
                 }
               ],
@@ -1181,7 +1181,7 @@
         }
       ],
       "hours": "10:30–14:30",
-      "error": null
+      "error": "RuntimeError: scraper returned 0 dishes and 0 notes"
     }
   ]
 }
