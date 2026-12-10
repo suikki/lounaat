@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:57:15Z",
+  "generated_at": "2026-12-10T15:27:47Z",
   "iso_week": 50,
   "restaurants": [
     {
@@ -135,7 +135,7 @@
               "dishes": [
                 {
                   "name": "Maukkaita Hertan pannulla paistettuja jauhelihapihvejä",
-                  "meta": "M, G"
+                  "meta": "SAA M, G, L, G"
                 },
                 {
                   "name": "Yrtti-smetana gratinoitua alaskan seitiä",
@@ -153,7 +153,17 @@
               "dishes": [
                 {
                   "name": "Umaminen nuudelikeitto",
-                  "meta": "M"
+                  "meta": "M, G, VEG"
+                }
+              ],
+              "price": null
+            },
+            {
+              "name": "Keittiöstä päivän vegaani",
+              "dishes": [
+                {
+                  "name": "Meksikon kasvispihvit & vegemajoneesi",
+                  "meta": null
                 }
               ],
               "price": null
@@ -169,7 +179,7 @@
               "name": "Lounas",
               "dishes": [
                 {
-                  "name": "Mausteinen kebab & ranskalaisia",
+                  "name": "Mausteinen kanakebab & ranskalaisia",
                   "meta": "M, G"
                 },
                 {
@@ -191,7 +201,7 @@
               "name": "Keitto",
               "dishes": [
                 {
-                  "name": "Palsternakka- omenakeitto",
+                  "name": "Myskikurpitsa-sellerikeitto",
                   "meta": "L, G"
                 }
               ],
@@ -333,7 +343,7 @@
                 },
                 {
                   "name": "Kahden lohen kananmunasalaattia",
-                  "meta": "M, G"
+                  "meta": "L, G"
                 },
                 {
                   "name": "Waldorfinsalaattia sis. selleri ja pähkinä",
@@ -698,11 +708,19 @@
                   "meta": "L, M, VEG"
                 },
                 {
+                  "name": "Chilipaahdettua uunilohta",
+                  "meta": "L, M, G"
+                },
+                {
+                  "name": "Mallaskanaa",
+                  "meta": "L, M"
+                },
+                {
                   "name": "Valkosipulikermaperunoita",
                   "meta": "L, G"
                 },
                 {
-                  "name": "Rakuunaporkkanoita",
+                  "name": "Parsakaalia",
                   "meta": "L, M, G, VEG"
                 },
                 {
