@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:27:47Z",
+  "generated_at": "2026-12-11T16:34:16Z",
   "iso_week": 50,
   "restaurants": [
     {
@@ -179,19 +179,23 @@
               "name": "Lounas",
               "dishes": [
                 {
-                  "name": "Mausteinen kanakebab & ranskalaisia",
+                  "name": "Mausteinen kanakebab ranskalaisilla",
                   "meta": "M, G"
+                },
+                {
+                  "name": "– kermaviilikastike",
+                  "meta": "L, G"
                 },
                 {
                   "name": "Kermaista lohipastaa",
                   "meta": "L"
                 },
                 {
-                  "name": "Chef: Hot honey halloumi burgeri bataatti ranskalaisilla",
-                  "meta": "L"
+                  "name": "Chef: Hot honey halloumi burgeri bataatti ranskalaisilla & mango-majoneesilla L, KASVIS",
+                  "meta": null
                 },
                 {
-                  "name": "Jälkiruoaksi: kaura-omenapaistos",
+                  "name": "(VEG burgeri keittiöstä)",
                   "meta": null
                 }
               ],
@@ -202,7 +206,17 @@
               "dishes": [
                 {
                   "name": "Myskikurpitsa-sellerikeitto",
-                  "meta": "L, G"
+                  "meta": "M, G, VEG"
+                }
+              ],
+              "price": null
+            },
+            {
+              "name": "Jälkiruoka",
+              "dishes": [
+                {
+                  "name": "kaura-omenapaistosta ja vaniljavaahtoa",
+                  "meta": "L"
                 }
               ],
               "price": null
@@ -797,6 +811,18 @@
                 {
                   "name": "Whiskey BBQ -maustettuja kasvisburgereita",
                   "meta": "L, M"
+                },
+                {
+                  "name": "Porsaanleikkeitä",
+                  "meta": "L, M"
+                },
+                {
+                  "name": "Rogan josh – mausteista kashmirilaista kanapataa",
+                  "meta": "L, G"
+                },
+                {
+                  "name": "Itte tehdyt bataatti-tahinipihvit",
+                  "meta": "L, M, VEG"
                 },
                 {
                   "name": "Ranskalaisia perunoita",
