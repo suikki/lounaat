@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:34:16Z",
+  "generated_at": "2026-12-12T00:37:34Z",
   "iso_week": 50,
   "restaurants": [
     {
@@ -226,7 +226,7 @@
         }
       ],
       "hours": "10:30–13:00",
-      "error": null
+      "error": "RuntimeError: scraper returned 0 dishes and 0 notes"
     },
     {
       "key": "linkosuo_orvokki",
@@ -234,30 +234,26 @@
       "url": "https://linkosuo.fi/toimipaikka/lounasravintola-orvokki/",
       "days": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-14",
           "weekday": "Maanantai",
           "sections": [
             {
               "name": "Lounas",
               "dishes": [
                 {
-                  "name": "Possun jättilehtipihvit",
-                  "meta": "M, G"
+                  "name": "Jalapeno-cheddarbroileria",
+                  "meta": "L, G"
                 },
                 {
-                  "name": "– sinihomejuustoperunat ja buffalodippi",
-                  "meta": "L, M, G"
+                  "name": "Pinaattiset kasvispihvit tuorejuustosydämellä",
+                  "meta": "L, G"
                 },
                 {
-                  "name": "– paahdettua valkosipuliporkkanaa",
-                  "meta": "G, VEG"
+                  "name": "– pestojogurttia",
+                  "meta": "L, G"
                 },
                 {
-                  "name": "Sitruunainen tonnikalalasagnette",
-                  "meta": "L"
-                },
-                {
-                  "name": "Kermainen herkkusienikeitto",
+                  "name": "Kermainen riistakäristyskeitto katajanmarjalla",
                   "meta": "L, G"
                 }
               ],
@@ -267,31 +263,27 @@
           "note": null
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-15",
           "weekday": "Tiistai",
           "sections": [
             {
               "name": "Lounas",
               "dishes": [
                 {
-                  "name": "Broileria cordon bleu",
-                  "meta": null
-                },
-                {
-                  "name": "– sinappi-kurkkumajoneesi",
+                  "name": "Lihamureketta ja pekonikastiketta",
                   "meta": "M, G"
                 },
                 {
-                  "name": "Tex mex-kasvistortillavuoka cheddarjuustolla ja jalapenoilla",
+                  "name": "– rouhea maalaisperunamuusi",
+                  "meta": "L, G"
+                },
+                {
+                  "name": "Kasvisburgerit – kasvispihviä, Monterey jack-juustoa, big mac-majoneesia, marinoitua sipulia, suolakurkkua ja tomaattia",
                   "meta": "L"
                 },
                 {
-                  "name": "Hernekeitto",
-                  "meta": "M, G"
-                },
-                {
-                  "name": "– pannukakkua ripauksella kardemummaa ja mansikkahilloa",
-                  "meta": null
+                  "name": "Koskenlaskijan kanakeitto",
+                  "meta": "L, G"
                 }
               ],
               "price": "13,80 €"
@@ -300,27 +292,35 @@
           "note": null
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-16",
           "weekday": "Keskiviikko",
           "sections": [
             {
               "name": "Lounas",
               "dishes": [
                 {
-                  "name": "Lihapullat BBQ-kermakastikkeessa",
-                  "meta": "L, G"
+                  "name": "Paneroitua kampelaa",
+                  "meta": "M, G"
                 },
                 {
-                  "name": "Butter chicken",
-                  "meta": "saa myös butter tofu VEG,G, L, G"
+                  "name": "– sitruunadippiä",
+                  "meta": "M, G"
                 },
                 {
-                  "name": "– basmatiriisiä ja korianteri-tuoretomaattisambal",
+                  "name": "Thai-kookosbroileria",
+                  "meta": "M, G"
+                },
+                {
+                  "name": "– basmatiriisiä",
                   "meta": "G, VEG"
                 },
                 {
-                  "name": "Kukkakaalisosekeittoa",
+                  "name": "Kasviskaalikeittoa",
                   "meta": "G, VEG"
+                },
+                {
+                  "name": "Kahvin kanssa marjapiirakkaa L, saa myös",
+                  "meta": "M, G"
                 }
               ],
               "price": "13,80 €"
@@ -329,79 +329,31 @@
           "note": null
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-17",
           "weekday": "Torstai",
           "sections": [
             {
               "name": "Lounas",
               "dishes": [
                 {
-                  "name": "Joululounas!",
-                  "meta": null
-                },
-                {
-                  "name": "Sienisalaattia",
-                  "meta": "M, G"
-                },
-                {
-                  "name": "Rosollia ja rosollikastiketta",
-                  "meta": "L, G, VEG"
-                },
-                {
-                  "name": "Herneitä",
-                  "meta": "G, VEG"
-                },
-                {
-                  "name": "Orvokin sipulisilliä",
-                  "meta": "M, G"
-                },
-                {
-                  "name": "Kahden lohen kananmunasalaattia",
+                  "name": "Valkosipuligratinoitu savubratwurstpannu",
                   "meta": "L, G"
                 },
                 {
-                  "name": "Waldorfinsalaattia sis. selleri ja pähkinä",
+                  "name": "Orvokin oma: Halloum-punajuuriröstit",
                   "meta": "L, G"
                 },
                 {
-                  "name": "Hedelmäistä vihersalaattia",
-                  "meta": "G, VEG"
+                  "name": "– avokado-limefraiche",
+                  "meta": "L, G"
                 },
                 {
-                  "name": "Höyryperunoita",
-                  "meta": "G, VEG"
-                },
-                {
-                  "name": "Lanttulaatikkoa",
-                  "meta": "saa VEG,G, L"
-                },
-                {
-                  "name": "Porkkanalaatikkoa",
-                  "meta": "saa VEG,G, L, G"
-                },
-                {
-                  "name": "Perunalaatikkoa",
-                  "meta": "saa VEG,G, L"
-                },
-                {
-                  "name": "Karjalanpaistia",
+                  "name": "Texmex-keitto naudanjauhelihasta",
                   "meta": "M, G"
                 },
                 {
-                  "name": "Vegaaninen karjalanpaisti seitanilla",
-                  "meta": "VEG"
-                },
-                {
-                  "name": "Kinkkua ja Orvokin pippurisinappia",
-                  "meta": "L, M, G"
-                },
-                {
-                  "name": "Kahvin kanssa piparkakkurahkaa",
-                  "meta": "saa myös VEG,G, L"
-                },
-                {
-                  "name": "Hinta 14€",
-                  "meta": "ei kanta-asiakasalennuksia eikä lounaspassin ilmaisia lounaita"
+                  "name": "– nachoja",
+                  "meta": "G, VEG"
                 }
               ],
               "price": "13,80 €"
@@ -410,30 +362,30 @@
           "note": null
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-18",
           "weekday": "Perjantai",
           "sections": [
             {
               "name": "Lounas",
               "dishes": [
                 {
-                  "name": "Possun niskaa punaviinikastikkeessa",
+                  "name": "Kananpojan luuttomat wingsit medium-siipikastikkeella",
                   "meta": "M, G"
                 },
                 {
-                  "name": "– lohkoperunat",
-                  "meta": "G, VEG"
+                  "name": "Juustoinen pepperonipizza",
+                  "meta": "L"
                 },
                 {
-                  "name": "Kana-ceasarlämppärit",
-                  "meta": "VL"
-                },
-                {
-                  "name": "Meksikolainen maissikeitto",
+                  "name": "Lehtikaalikeitto",
                   "meta": "L, G"
                 },
                 {
-                  "name": "Kahvin kanssa jogurttimarjamousse",
+                  "name": "– keitetyt kananmunat",
+                  "meta": null
+                },
+                {
+                  "name": "Kahvin kanssa vaniljapannacottaa ja hedelmäkastiketta",
                   "meta": "L, G"
                 }
               ],
