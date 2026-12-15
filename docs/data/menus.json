@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:51:38Z",
+  "generated_at": "2026-12-15T20:25:59Z",
   "iso_week": 51,
   "restaurants": [
     {
@@ -70,8 +70,8 @@
                   "meta": "M, G, VEG"
                 },
                 {
-                  "name": "Linkosuon peruna-ja lanttulaatikkoa",
-                  "meta": null
+                  "name": "Linkosuon peruna- ja lanttulaatikkoa",
+                  "meta": "L"
                 },
                 {
                   "name": "Bataattigratiini karamellisoidulla sipulilla",
@@ -353,7 +353,7 @@
                   "meta": "M, G"
                 },
                 {
-                  "name": "Juustoinen pepperonipizza",
+                  "name": "Juustoinen pepperonipannupizza",
                   "meta": "L"
                 },
                 {
