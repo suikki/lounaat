@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:25:59Z",
+  "generated_at": "2026-12-16T12:33:30Z",
   "iso_week": 51,
   "restaurants": [
     {
@@ -113,10 +113,6 @@
                 {
                   "name": "Mehevää kasvis-härkäpapu kaalipaistos",
                   "meta": "M, G, VEG"
-                },
-                {
-                  "name": "Chef´s: Pariloitua lohta, paahdetuilla perunoilla sekä tillillä, kermaviikastikeella",
-                  "meta": "L, G"
                 }
               ],
               "price": "13,80 €"
@@ -295,11 +291,11 @@
                   "meta": "G, VEG"
                 },
                 {
-                  "name": "Kasviskaalikeittoa",
+                  "name": "Kaurakermainen linssi-tomaattikeitto",
                   "meta": "G, VEG"
                 },
                 {
-                  "name": "Kahvin kanssa Orvokin marjapiirakkaa",
+                  "name": "Kahvin kanssa Orvokin kookos-marjapiirakkaa",
                   "meta": "M, G"
                 }
               ],
@@ -583,6 +579,18 @@
                   "meta": "VL, G"
                 },
                 {
+                  "name": "Porkkanalaatikkoa",
+                  "meta": "L, G"
+                },
+                {
+                  "name": "Lihapyöryköitä",
+                  "meta": "L, M"
+                },
+                {
+                  "name": "Crispy chicken – rapeaa kanaa",
+                  "meta": "L, M"
+                },
+                {
                   "name": "Paistettua riisiä",
                   "meta": "L, M, G"
                 },
@@ -703,6 +711,10 @@
                 {
                   "name": "Paahdettuja kaskijuureksia",
                   "meta": "L, M, G"
+                },
+                {
+                  "name": "Ruohosipuli-kermaviilikastiketta",
+                  "meta": "L, G"
                 },
                 {
                   "name": "Perinteistä marjapiirakkaa",
