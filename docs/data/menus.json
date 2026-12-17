@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:46:31Z",
+  "generated_at": "2026-12-17T14:28:30Z",
   "iso_week": 51,
   "restaurants": [
     {
@@ -659,6 +659,14 @@
                 },
                 {
                   "name": "Paahdettua paprikaa ja munakoisoa",
+                  "meta": "L, M, G, VEG"
+                },
+                {
+                  "name": "Kermaperunoita",
+                  "meta": "L, G"
+                },
+                {
+                  "name": "Yrttiperunaa",
                   "meta": "L, M, G, VEG"
                 },
                 {
