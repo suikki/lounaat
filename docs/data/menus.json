@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:28:30Z",
+  "generated_at": "2026-12-18T09:50:40Z",
   "iso_week": 51,
   "restaurants": [
     {
@@ -178,7 +178,7 @@
                 },
                 {
                   "name": "Juustoinen jauheliha-kesäkurpitsa melanzane",
-                  "meta": "L, G"
+                  "meta": "SAA keittiöstä, L, G, VEG"
                 },
                 {
                   "name": "Chef´s: BBQ -coleslaw kanaburgeri ranskalaisilla perunoilla",
@@ -191,8 +191,18 @@
               "name": "Keitto",
               "dishes": [
                 {
-                  "name": "Porkkana-myskikurpitsakeitto L,G,KASVIS",
-                  "meta": null
+                  "name": "Porkkana-myskikurpitsakeitto",
+                  "meta": "M, G, VEG"
+                }
+              ],
+              "price": null
+            },
+            {
+              "name": "Jälkiruoka",
+              "dishes": [
+                {
+                  "name": "New York cheese cake",
+                  "meta": "L, G"
                 }
               ],
               "price": null
@@ -349,8 +359,12 @@
                   "meta": "M, G"
                 },
                 {
+                  "name": "– sinihomejuustodippi ja uuniranskalaiset",
+                  "meta": "L, G, VEG"
+                },
+                {
                   "name": "Juustoinen pepperonipannupizza",
-                  "meta": "L"
+                  "meta": "VL"
                 },
                 {
                   "name": "Lehtikaalikeitto",
@@ -725,7 +739,7 @@
                   "meta": "L, G"
                 },
                 {
-                  "name": "Perinteistä marjapiirakkaa",
+                  "name": "Pientä makeaa",
                   "meta": "L"
                 }
               ],
