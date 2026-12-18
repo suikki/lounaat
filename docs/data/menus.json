@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:50:40Z",
+  "generated_at": "2026-12-18T14:02:58Z",
   "iso_week": 51,
   "restaurants": [
     {
@@ -725,6 +725,10 @@
                 {
                   "name": "Kasvispyöryköitä",
                   "meta": "L, M, G"
+                },
+                {
+                  "name": "Lihapyöryköitä",
+                  "meta": "L, M"
                 },
                 {
                   "name": "Paahdettuja grilliperunoita",
