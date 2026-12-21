@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:23:53Z",
+  "generated_at": "2026-12-21T13:13:20Z",
   "iso_week": 52,
   "restaurants": [
     {
@@ -309,6 +309,10 @@
                 {
                   "name": "Artisokka-valkosipulipastaa",
                   "meta": "L"
+                },
+                {
+                  "name": "Possunniskaa Alabaman tyyliin",
+                  "meta": "L, M, G"
                 },
                 {
                   "name": "Kermaperunoita",
@@ -627,8 +631,8 @@
                   "meta": "L, G"
                 },
                 {
-                  "name": "Kebab riisillä",
-                  "meta": "L"
+                  "name": "Paistettua lohta",
+                  "meta": "L, G"
                 },
                 {
                   "name": "Speakeasyn original wingsejä eri kastikevahvuuksilla",
