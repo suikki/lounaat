@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:32:55Z",
+  "generated_at": "2026-12-29T08:27:33Z",
   "iso_week": 53,
   "restaurants": [
     {
@@ -79,7 +79,7 @@
               "dishes": [
                 {
                   "name": "persikka paistosta ja vaniljakastiketta",
-                  "meta": "L"
+                  "meta": "Saatavilla ja jälkiruokaa, L, M, G, VEG"
                 }
               ],
               "price": null
@@ -410,11 +410,11 @@
                   "meta": "L, M, G, VEG"
                 },
                 {
-                  "name": "Maalaislohkoperunoita",
+                  "name": "Maustepaahdettuja perunoita",
                   "meta": "L, M, G, VEG"
                 },
                 {
-                  "name": "Paahdettuja juureksia",
+                  "name": "Kukka- ja parsakaalia",
                   "meta": "L, M, G, VEG"
                 },
                 {
