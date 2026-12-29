@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:27:33Z",
+  "generated_at": "2026-12-29T13:42:24Z",
   "iso_week": 53,
   "restaurants": [
     {
@@ -408,6 +408,10 @@
                 {
                   "name": "Linssidahl – linssimuhennosta",
                   "meta": "L, M, G, VEG"
+                },
+                {
+                  "name": "Polpette al sugo – Lihapyöryköitä tomaattikastikkeessa",
+                  "meta": "L, M"
                 },
                 {
                   "name": "Maustepaahdettuja perunoita",
