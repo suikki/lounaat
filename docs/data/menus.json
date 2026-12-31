@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:02:32Z",
+  "generated_at": "2026-12-31T11:16:10Z",
   "iso_week": 53,
   "restaurants": [
     {
@@ -130,7 +130,7 @@
               "name": "Lounas",
               "dishes": [
                 {
-                  "name": "Rapeaa turskaa & remouladekastiketta",
+                  "name": "Rapeaa kalaa & remouladekastiketta",
                   "meta": "M, G"
                 },
                 {
@@ -140,10 +140,6 @@
                 {
                   "name": "– yrttiperunoita",
                   "meta": "M, G, VEG"
-                },
-                {
-                  "name": "Kahvin kanssa joulutorttuja",
-                  "meta": null
                 }
               ],
               "price": "13,80 €"
@@ -152,8 +148,18 @@
               "name": "Keitto",
               "dishes": [
                 {
-                  "name": "Juustoinen kukkakaalikeitto",
-                  "meta": "L, G"
+                  "name": "Juustoinen kukkakaalikeitto L, G, KASVIS",
+                  "meta": null
+                }
+              ],
+              "price": null
+            },
+            {
+              "name": "Keittiöstä päivän vegaani",
+              "dishes": [
+                {
+                  "name": "Kasvis-vöner paistos",
+                  "meta": null
                 }
               ],
               "price": null
