@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:16:10Z",
+  "generated_at": "2026-12-31T13:16:05Z",
   "iso_week": 53,
   "restaurants": [
     {
@@ -520,11 +520,23 @@
                   "meta": "L, M, G"
                 },
                 {
+                  "name": "Porsaanleikkeitä",
+                  "meta": "L, M"
+                },
+                {
                   "name": "Maalaisranskalaisia",
                   "meta": "L, M, G, VEG"
                 },
                 {
                   "name": "Timjamipunajuuria",
+                  "meta": "L, M, G, VEG"
+                },
+                {
+                  "name": "Pinaattiriisiä",
+                  "meta": "L, M, G, VEG"
+                },
+                {
+                  "name": "Tilliperunoita",
                   "meta": "L, M, G, VEG"
                 },
                 {
