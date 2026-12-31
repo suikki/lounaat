@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:02:31Z",
+  "generated_at": "2026-12-31T08:02:32Z",
   "iso_week": 53,
   "restaurants": [
     {
@@ -140,6 +140,10 @@
                 {
                   "name": "– yrttiperunoita",
                   "meta": "M, G, VEG"
+                },
+                {
+                  "name": "Kahvin kanssa joulutorttuja",
+                  "meta": null
                 }
               ],
               "price": "13,80 €"
@@ -149,16 +153,6 @@
               "dishes": [
                 {
                   "name": "Juustoinen kukkakaalikeitto",
-                  "meta": "L, G"
-                }
-              ],
-              "price": null
-            },
-            {
-              "name": "Jälkiruoka",
-              "dishes": [
-                {
-                  "name": "omena chiavanukasta",
                   "meta": "L, G"
                 }
               ],
